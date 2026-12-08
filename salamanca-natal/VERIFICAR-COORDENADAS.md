@@ -14,7 +14,6 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 | Plaza de Anaya e Universidade | 260 m | 40.9614, -5.667 | [abrir](https://www.google.com/maps?q=40.9614,-5.667) |
 | Catedrais e Muralha | 200 m | 40.9603, -5.666 | [abrir](https://www.google.com/maps?q=40.9603,-5.666) |
 | Casa Lis e Ponte Romana | 250 m | 40.9593, -5.6677 | [abrir](https://www.google.com/maps?q=40.9593,-5.6677) |
-| Extra: San Esteban | 250 m | 40.9598, -5.6645 | [abrir](https://www.google.com/maps?q=40.9598,-5.6645) |
 
 ## Pontos (por ordem do roteiro)
 
@@ -27,7 +26,7 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 | 5 | Casa de las Conchas | ✅ confirmada por Levy | 40.96282972, -5.66586584 | [abrir](https://www.google.com/maps?q=40.96282972,-5.66586584) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 6 | La Clerecía | ✅ confirmada por Levy | 40.96286312, -5.6661283 | [abrir](https://www.google.com/maps?q=40.96286312,-5.6661283) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 7 | Plaza de Anaya e Mercado de Natal | ✅ confirmada por Levy | 40.96139, -5.666023 | [abrir](https://www.google.com/maps?q=40.96139,-5.666023) | Coordenada enviada e verificada por Levy (Google Maps) |
-| 8 | Palácio de Anaya | ✅ confirmada por Levy | 40.96161414, -5.66544351 | [abrir](https://www.google.com/maps?q=40.96161414,-5.66544351) | Coordenada enviada e verificada por Levy (Google Maps) (sem foto) |
+| 8 | Palácio de Anaya | ✅ confirmada por Levy | 40.96161414, -5.66544351 | [abrir](https://www.google.com/maps?q=40.96161414,-5.66544351) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 9 | Universidade de Salamanca | ✅ confirmada por Levy | 40.96131953, -5.66722981 | [abrir](https://www.google.com/maps?q=40.96131953,-5.66722981) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 10 | Fachada plateresca da Universidade | ✅ confirmada por Levy | 40.96143125, -5.66705912 | [abrir](https://www.google.com/maps?q=40.96143125,-5.66705912) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 11 | Monumento a Fray Luis de León | ✅ confirmada por Levy | 40.96162737, -5.66747369 | [abrir](https://www.google.com/maps?q=40.96162737,-5.66747369) | Coordenada enviada e verificada por Levy (Google Maps) |
@@ -43,15 +42,12 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 | 21 | Museu de Art Déco e Art Nouveau (Casa Lis) | ✅ confirmada por Levy | 40.95953195, -5.66659831 | [abrir](https://www.google.com/maps?q=40.95953195,-5.66659831) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 22 | Monumento à Cruz de Cristo | ✅ confirmada por Levy | 40.95931905, -5.66771476 | [abrir](https://www.google.com/maps?q=40.95931905,-5.66771476) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 23 | Ponte Romana e Touro (Verraco) | ✅ confirmada por Levy | 40.95914, -5.6691 | [abrir](https://www.google.com/maps?q=40.95914,-5.6691) | Ponto medio entre o Toro (40.95916,-5.66915) e o Berrão (40.95912,-5.66904) do Levy - fundidos num so (12 m) |
-| 24 | Torre dos Anaya | 🟡 OpenStreetMap - confirmar | 40.96196, -5.66436 | [abrir](https://www.google.com/maps?q=40.96196,-5.66436) | OpenStreetMap (Nominatim): Torre de los Anaya (extra opcional, fora da lista do Levy) |
-| 25 | Jardim Polar (Santo Domingo de la Cruz) | 🟡 OpenStreetMap - confirmar | 40.95923, -5.66359 | [abrir](https://www.google.com/maps?q=40.95923,-5.66359) | OpenStreetMap (Nominatim): Jardines de Santo Domingo (extra opcional) |
-| 26 | Plaza del Concilio de Trento | 🟡 OpenStreetMap - confirmar | 40.96074, -5.66379 | [abrir](https://www.google.com/maps?q=40.96074,-5.66379) | OpenStreetMap (Nominatim): Plaza del Concilio de Trento (extra opcional) |
 
 ## Atenção especial
 
-- **Sem coordenada sua (🟡):** Palácio de Garcigrande (posição do OpenStreetMap) e os 3 extras do fim (Torre dos Anaya, Jardim Polar, Plaza del Concilio de Trento), que não estavam na sua lista. Diga-me se os quer manter ou tirar.
+- **Sem coordenada sua (🟡):** só o Palácio de Garcigrande (posição do OpenStreetMap).
 - **Raios pequenos (10-25 m):** na zona da Universidade há 6 pontos a menos de 50 m uns dos outros. O app escolhe sempre o ponto mais próximo. Se dispararem fora de ordem no teste, ajustar o raio.
 - **Ponte Romana e Touro:** o Toro e o Berrão ficam a 12 m um do outro, por isso foram fundidos num só ponto.
-- **Fotos:** o Palácio de Anaya não tem foto (pode ser acrescentada). A foto enviada como Palácio de Anaya mostrava uma catedral e a da Catedral Velha parecia o portal da Nova, por isso foram atribuídas pelo que aparece nelas.
+- **Fotos:** a foto da Catedral Velha parecia o portal da Nova; foi atribuída pelo que aparece nela. O Cruz de Cristo e o Lienzo foram enviados por si.
 - **Textos pouco certos:** Cruz de Cristo, Lienzo da Muralha, Fray Luis e São Martinho foram escritos com informação geral, sem a app oficial. Rever.
 - **Datas:** o tour só faz sentido entre 26/11/2026 e 06/01/2027; luzes acendem às 18h.

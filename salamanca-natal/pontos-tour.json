@@ -2,7 +2,7 @@
   "tour": {
     "nome": "Natal de Salamanca",
     "descricao": "Roteiro a pé pelas luzes e pelo Mercado de Natal de Salamanca",
-    "versao": "1.2.1",
+    "versao": "1.2.2",
     "idiomas": [
       "pt",
       "en",
@@ -13,7 +13,7 @@
       "inicio": "2026-11-26",
       "fim": "2027-01-06"
     },
-    "totalPontos": 26,
+    "totalPontos": 23,
     "nota": "O app le os pontos de dentro do index.html. Este ficheiro serve de referencia. Coordenadas: ver VERIFICAR-COORDENADAS.md. Textos baseados na app oficial Turismo Salamanca (parafraseado).",
     "aldeias": [
       {
@@ -78,22 +78,6 @@
           "en": "We head down towards the river Tormes to finish at the oldest spot in the city. You will pass Casa Lis, the Cross of Christ and the Roman Bridge, where the granite bull stands.",
           "es": "Bajamos hacia el río Tormes para terminar en el punto más antiguo de la ciudad. Pasará por la Casa Lis, la Cruz de Cristo y el Puente Romano, donde está el toro de granito.",
           "fr": "Nous descendons vers le Tormes pour finir au point le plus ancien de la ville. Vous passerez par la Casa Lis, la Croix du Christ et le pont romain, où se dresse le taureau de granit."
-        }
-      },
-      {
-        "id": "z5",
-        "nome": "Extra: San Esteban",
-        "lat": 40.9598,
-        "lng": -5.6645,
-        "raio": 250,
-        "img": [
-          "images/huerto.jpg"
-        ],
-        "texto": {
-          "pt": "Pontos extra opcionais junto ao Convento de San Esteban: a Torre dos Anaya, o Jardim Polar e a Plaza del Concilio de Trento.",
-          "en": "Optional extra stops near the Convent of San Esteban: the Torre de los Anaya, the Polar Garden and Plaza del Concilio de Trento.",
-          "es": "Puntos extra opcionales junto al Convento de San Esteban: la Torre de los Anaya, el Jardín Polar y la Plaza del Concilio de Trento.",
-          "fr": "Étapes supplémentaires facultatives près du couvent de San Esteban : la Torre de los Anaya, le Jardin Polaire et la Plaza del Concilio de Trento."
         }
       }
     ],
@@ -236,13 +220,16 @@
         "lng": -5.66544351,
         "raio": 25,
         "coord": "ok",
-        "fonte": "Coordenada enviada e verificada por Levy (Google Maps) (sem foto)",
+        "fonte": "Coordenada enviada e verificada por Levy (Google Maps)",
         "texto": {
           "pt": "Este é o Colégio de San Bartolomé, ou Palácio de Anaya, fundado em 1401 pelo arcebispo Diego de Anaya e ligado ao primeiro colégio universitário de Espanha. O edifício atual é neoclássico e hoje é da Faculdade de Filologia. Fica a poucos passos do Mercado de Natal da Plaza de Anaya.",
           "en": "This is the Colegio de San Bartolomé, or Anaya Palace, founded in 1401 by Archbishop Diego de Anaya and linked to the first university college in Spain. The present building is neoclassical and now belongs to the Faculty of Philology. It is a few steps from the Christmas Market in Plaza de Anaya.",
           "es": "Este es el Colegio de San Bartolomé, o Palacio de Anaya, fundado en 1401 por el arzobispo Diego de Anaya y vinculado al primer colegio mayor de España. El edificio actual es neoclásico y hoy es de la Facultad de Filología. Está a pocos pasos del Mercado de Navidad de la Plaza de Anaya.",
           "fr": "Voici le Colegio de San Bartolomé, ou palais d'Anaya, fondé en 1401 par l'archevêque Diego de Anaya et lié au premier collège universitaire d'Espagne. L'édifice actuel est néoclassique et abrite la faculté de philologie. Il est à quelques pas du marché de Noël de la Plaza de Anaya."
-        }
+        },
+        "img": [
+          "images/palacio-anaya.jpg"
+        ]
       },
       {
         "id": "sal-universidade",
@@ -529,54 +516,6 @@
           "images/ponte-romana.jpg",
           "images/touro.jpg"
         ]
-      },
-      {
-        "id": "sal-torre-anaya",
-        "aldeia": "Extra: San Esteban",
-        "nome": "Torre dos Anaya",
-        "lat": 40.96196,
-        "lng": -5.66436,
-        "raio": 35,
-        "coord": "osm",
-        "fonte": "OpenStreetMap (Nominatim): Torre de los Anaya (extra opcional, fora da lista do Levy)",
-        "texto": {
-          "pt": "A Torre dos Anaya é um palácio fortificado do século XV, uma casa-torre que mostra o poder da nobreza de Salamanca no fim da Idade Média. Ainda se vê a torre, o pátio e salas com tetos de madeira. Hoje serve de sala de exposições, e no Natal recebe a exposição do presépio tradicional.",
-          "en": "The Torre de los Anaya is a 15th-century fortified palace, a tower house that shows the power of the Salamanca nobility in the late Middle Ages. You can still see the tower, the courtyard and rooms with wooden ceilings. Today it is an exhibition hall, and at Christmas it hosts the traditional nativity scene exhibition.",
-          "es": "La Torre de los Anaya es un palacio fortificado del siglo XV, una casa torre que muestra el poder de la nobleza salmantina a finales de la Edad Media. Aún se ven la torre, el patio y salas con techos de madera. Hoy es sala de exposiciones y en Navidad acoge la exposición del belén tradicional.",
-          "fr": "La Torre de los Anaya est un palais fortifié du XVe siècle, une maison-tour qui montre le pouvoir de la noblesse de Salamanque à la fin du Moyen Âge. On y voit encore la tour, la cour et des salles aux plafonds de bois. Elle sert aujourd'hui de salle d'exposition et, à Noël, accueille l'exposition de la crèche traditionnelle."
-        }
-      },
-      {
-        "id": "sal-jardim-polar",
-        "aldeia": "Extra: San Esteban",
-        "nome": "Jardim Polar (Santo Domingo de la Cruz)",
-        "lat": 40.95923,
-        "lng": -5.66359,
-        "raio": 50,
-        "coord": "osm",
-        "fonte": "OpenStreetMap (Nominatim): Jardines de Santo Domingo (extra opcional)",
-        "texto": {
-          "pt": "Os Jardines de Santo Domingo de la Cruz transformam-se este ano numa oficina de Natal. Há casinhas de gengibre, duendes, bengalas doces e oliveiras enfeitadas, com música e histórias de Natal. Abre todos os dias das 18:30 às 22:00 (até às 20:30 nos dias 24 e 31 de dezembro) e a entrada é gratuita.",
-          "en": "The Jardines de Santo Domingo de la Cruz are turned this year into a Christmas workshop. There are gingerbread houses, elves, candy canes and decorated olive trees, with Christmas music and stories. Open every day from 6:30 to 10 pm (until 8:30 pm on 24 and 31 December) and free to enter.",
-          "es": "Los Jardines de Santo Domingo de la Cruz se transforman este año en un taller de Navidad. Hay casitas de jengibre, duendes, bastones de caramelo y olivos adornados, con música y cuentos navideños. Abre todos los días de 18:30 a 22:00 (hasta las 20:30 los días 24 y 31 de diciembre) y la entrada es gratuita.",
-          "fr": "Les Jardines de Santo Domingo de la Cruz se transforment cette année en atelier de Noël. On y trouve des maisons en pain d'épices, des lutins, des sucres d'orge et des oliviers décorés, avec de la musique et des histoires de Noël. Ouvert tous les jours de 18 h 30 à 22 h (jusqu'à 20 h 30 les 24 et 31 décembre), entrée gratuite."
-        }
-      },
-      {
-        "id": "sal-concilio-trento",
-        "aldeia": "Extra: San Esteban",
-        "nome": "Plaza del Concilio de Trento",
-        "lat": 40.96074,
-        "lng": -5.66379,
-        "raio": 45,
-        "coord": "osm",
-        "fonte": "OpenStreetMap (Nominatim): Plaza del Concilio de Trento (extra opcional)",
-        "texto": {
-          "pt": "Nesta praça ficam o letreiro luminoso «Salamanca es Navidad», o lema do Natal da cidade, e uma árvore de Natal iluminada. Mesmo ao lado está o Convento de San Esteban, do século XIII, cuja fachada plateresca parece um grande retábulo e que está ligado a Cristóvão Colombo. É um bom sítio para a fotografia de grupo. Fim do roteiro, bom Natal!",
-          "en": "In this square you will find the illuminated sign «Salamanca es Navidad», the motto of the city's Christmas, and a lit Christmas tree. Right beside it is the Convent of San Esteban, from the 13th century, whose Plateresque façade looks like a huge altarpiece and which is linked to Christopher Columbus. It is a good spot for a group photo. End of the route, Merry Christmas!",
-          "es": "En esta plaza están el letrero luminoso «Salamanca es Navidad», el lema de la Navidad de la ciudad, y un árbol de Navidad iluminado. Justo al lado está el Convento de San Esteban, del siglo XIII, cuya fachada plateresca parece un gran retablo y que está ligado a Cristóbal Colón. Es un buen sitio para la foto de grupo. Fin del recorrido, ¡feliz Navidad!",
-          "fr": "Sur cette place se trouvent l'enseigne lumineuse « Salamanca es Navidad », la devise de Noël de la ville, et un sapin de Noël illuminé. Juste à côté se dresse le couvent de San Esteban, du XIIIe siècle, dont la façade plateresque ressemble à un immense retable et qui est lié à Christophe Colomb. C'est un bon endroit pour la photo de groupe. Fin du parcours, joyeux Noël !"
-        }
       }
     ]
   }
