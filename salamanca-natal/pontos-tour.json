@@ -1,0 +1,231 @@
+{
+  "tour": {
+    "nome": "Natal de Salamanca",
+    "descricao": "Roteiro a pé pelas luzes e pelo Mercado de Natal de Salamanca",
+    "versao": "1.0.0",
+    "idiomas": [
+      "pt",
+      "en",
+      "es",
+      "fr"
+    ],
+    "validade": {
+      "inicio": "2026-11-26",
+      "fim": "2027-01-06"
+    },
+    "totalPontos": 10,
+    "nota": "O app le os pontos de dentro do index.html. Este ficheiro serve de referencia. Coordenadas: ver VERIFICAR-COORDENADAS.md.",
+    "aldeias": [
+      {
+        "id": "z1",
+        "nome": "Plaza Mayor e Rúa Mayor",
+        "lat": 40.964,
+        "lng": -5.665,
+        "raio": 250,
+        "img": [
+          "images/zona-plaza-mayor.jpg"
+        ],
+        "texto": {
+          "pt": "Bem-vindo ao Natal de Salamanca! Começamos no coração da cidade dourada, onde as luzes se acendem todos os dias às 18h. Vai passar pela Plaza Mayor, pela Rúa Mayor e pela Casa de las Conchas.",
+          "en": "Welcome to Christmas in Salamanca! We start in the heart of the golden city, where the lights come on every day at 6 pm. You will pass the Plaza Mayor, the Rúa Mayor and the Casa de las Conchas.",
+          "es": "¡Bienvenido a la Navidad de Salamanca! Empezamos en el corazón de la ciudad dorada, donde las luces se encienden todos los días a las 18 h. Pasará por la Plaza Mayor, la Rúa Mayor y la Casa de las Conchas.",
+          "fr": "Bienvenue à Noël à Salamanque ! Nous commençons au cœur de la ville dorée, où les lumières s'allument chaque jour à 18 h. Vous passerez par la Plaza Mayor, la Rúa Mayor et la Casa de las Conchas."
+        }
+      },
+      {
+        "id": "z2",
+        "nome": "Catedrais e Universidade",
+        "lat": 40.9612,
+        "lng": -5.6668,
+        "raio": 200,
+        "img": [
+          "images/zona-catedrais.jpg"
+        ],
+        "texto": {
+          "pt": "Entramos agora na zona das catedrais, com o Mercado de Natal, os presépios e a universidade mais antiga de Espanha. Vai passar pela Plaza de Anaya, pela Universidade, pela Catedral e pelo Patio Chico.",
+          "en": "We now enter the cathedral district, with the Christmas Market, the nativity scenes and the oldest university in Spain. You will pass Plaza de Anaya, the University, the Cathedral and Patio Chico.",
+          "es": "Entramos ahora en la zona de las catedrales, con el Mercado de Navidad, los belenes y la universidad más antigua de España. Pasará por la Plaza de Anaya, la Universidad, la Catedral y el Patio Chico.",
+          "fr": "Nous entrons dans le quartier des cathédrales, avec le marché de Noël, les crèches et la plus ancienne université d'Espagne. Vous passerez par la Plaza de Anaya, l'université, la cathédrale et le Patio Chico."
+        }
+      },
+      {
+        "id": "z3",
+        "nome": "Jardins e San Esteban",
+        "lat": 40.9598,
+        "lng": -5.6645,
+        "raio": 250,
+        "img": [
+          "images/zona-san-esteban.jpg"
+        ],
+        "texto": {
+          "pt": "Terminamos nos jardins iluminados junto ao Convento de San Esteban: o jardim mais romântico de Salamanca, uma oficina de Natal e um letreiro luminoso. Vai passar pelo Huerto de Calixto y Melibea, pelo Jardim Polar e pela Plaza del Concilio de Trento.",
+          "en": "We finish in the illuminated gardens by the Convent of San Esteban: the most romantic garden in Salamanca, a Christmas workshop and a lit sign. You will pass the Huerto de Calixto y Melibea, the Polar Garden and Plaza del Concilio de Trento.",
+          "es": "Terminamos en los jardines iluminados junto al Convento de San Esteban: el jardín más romántico de Salamanca, un taller de Navidad y un letrero luminoso. Pasará por el Huerto de Calixto y Melibea, el Jardín Polar y la Plaza del Concilio de Trento.",
+          "fr": "Nous terminons dans les jardins illuminés près du couvent de San Esteban : le jardin le plus romantique de Salamanque, un atelier de Noël et une enseigne lumineuse. Vous passerez par le Huerto de Calixto y Melibea, le Jardin Polaire et la Plaza del Concilio de Trento."
+        }
+      }
+    ],
+    "pontos": [
+      {
+        "id": "sal-plaza-mayor",
+        "aldeia": "Plaza Mayor e Rúa Mayor",
+        "nome": "Plaza Mayor",
+        "lat": 40.96503,
+        "lng": -5.66406,
+        "raio": 70,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): centro da Plaza Mayor",
+        "texto": {
+          "pt": "Está na praça mais famosa de Salamanca, com uma árvore de Natal de 23 metros no centro. Todos os dias, às 18:30 e às 19:30, a fachada do Ayuntamiento serve de ecrã ao videomapping «La rana que detuvo la Navidad», com cerca de 10 minutos e entrada gratuita. Em alguns dias há uma sessão extra às 21:00.",
+          "en": "You are in Salamanca's most famous square, with a 23-metre Christmas tree in the centre. Every day at 6:30 pm and 7:30 pm, the façade of the Town Hall becomes a screen for the video mapping show «La rana que detuvo la Navidad», about 10 minutes long and free. On some days there is an extra show at 9 pm.",
+          "es": "Está en la plaza más famosa de Salamanca, con un árbol de Navidad de 23 metros en el centro. Todos los días, a las 18:30 y a las 19:30, la fachada del Ayuntamiento sirve de pantalla al videomapping «La rana que detuvo la Navidad», de unos 10 minutos y gratuito. Algunos días hay un pase extra a las 21:00.",
+          "fr": "Vous êtes sur la place la plus célèbre de Salamanque, avec un sapin de Noël de 23 mètres au centre. Chaque jour à 18 h 30 et 19 h 30, la façade de l'hôtel de ville sert d'écran au mapping vidéo « La rana que detuvo la Navidad », d'environ 10 minutes et gratuit. Certains jours, il y a une séance supplémentaire à 21 h."
+        }
+      },
+      {
+        "id": "sal-rua-mayor",
+        "aldeia": "Plaza Mayor e Rúa Mayor",
+        "nome": "Rúa Mayor",
+        "lat": 40.9634,
+        "lng": -5.6651,
+        "raio": 30,
+        "coord": "estimada",
+        "fonte": "Meio da Rúa Mayor entre a Plaza Mayor e a Plaza de Anaya (OSM: nº 22 em 40.96324,-5.66525) - confirmar",
+        "texto": {
+          "pt": "Siga pela Rúa Mayor, uma das ruas principais do centro histórico. No Natal está enfeitada com arcos de luz, três estrelas e a Lua. Ande devagar e olhe para cima, é aqui que a cidade dourada mais brilha ao fim do dia.",
+          "en": "Follow the Rúa Mayor, one of the main streets of the historic centre. At Christmas it is decorated with arches of light, three stars and the Moon. Walk slowly and look up, this is where the golden city shines most at the end of the day.",
+          "es": "Siga por la Rúa Mayor, una de las calles principales del centro histórico. En Navidad se adorna con arcos de luz, tres estrellas y la Luna. Camine despacio y mire hacia arriba: aquí la ciudad dorada brilla más al final del día.",
+          "fr": "Suivez la Rúa Mayor, l'une des rues principales du centre historique. À Noël, elle est ornée d'arches lumineuses, de trois étoiles et de la Lune. Marchez lentement et levez les yeux : c'est ici que la ville dorée brille le plus en fin de journée."
+        }
+      },
+      {
+        "id": "sal-casa-conchas",
+        "aldeia": "Plaza Mayor e Rúa Mayor",
+        "nome": "Casa de las Conchas",
+        "lat": 40.96296,
+        "lng": -5.66565,
+        "raio": 30,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): Casa de las Conchas, Calle Compañía",
+        "texto": {
+          "pt": "A fachada desta casa é coberta de conchas de pedra, um dos símbolos de Salamanca. No Natal, a luz e o som do espetáculo «Un cielo de estrellas» transformam a parede num céu estrelado. Tire aqui uma fotografia com calma.",
+          "en": "The façade of this house is covered in stone scallop shells, one of the symbols of Salamanca. At Christmas, the light and sound show «Un cielo de estrellas» turns the wall into a starry sky. Take your time and photograph it here.",
+          "es": "La fachada de esta casa está cubierta de conchas de piedra, uno de los símbolos de Salamanca. En Navidad, el espectáculo de luz y sonido «Un cielo de estrellas» convierte la pared en un cielo estrellado. Haga aquí una foto con calma.",
+          "fr": "La façade de cette maison est couverte de coquilles de pierre, l'un des symboles de Salamanque. À Noël, le spectacle son et lumière « Un cielo de estrellas » transforme le mur en ciel étoilé. Prenez le temps de la photographier."
+        }
+      },
+      {
+        "id": "sal-plaza-anaya",
+        "aldeia": "Catedrais e Universidade",
+        "nome": "Plaza de Anaya e Mercado de Natal",
+        "lat": 40.96133,
+        "lng": -5.66601,
+        "raio": 40,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): Plaza de Anaya (mercado montado na praça)",
+        "texto": {
+          "pt": "Aqui fica o Mercado de Natal de Salamanca, com a Catedral como pano de fundo e um carrossel ao estilo veneziano para os mais pequenos. Está aberto todos os dias das 12h às 14h e das 17h às 22h, e fecha às 20h nos dias 24 e 31 de dezembro. A entrada é gratuita.",
+          "en": "This is the Salamanca Christmas Market, with the Cathedral as a backdrop and a Venetian-style carousel for the little ones. It is open every day from 12 to 2 pm and from 5 to 10 pm, and closes at 8 pm on 24 and 31 December. Entry is free.",
+          "es": "Aquí está el Mercado de Navidad de Salamanca, con la Catedral de fondo y un carrusel de estilo veneciano para los más pequeños. Abre todos los días de 12 a 14 h y de 17 a 22 h, y cierra a las 20 h los días 24 y 31 de diciembre. La entrada es gratuita.",
+          "fr": "Vous êtes au marché de Noël de Salamanque, avec la cathédrale en toile de fond et un manège de style vénitien pour les plus petits. Il est ouvert tous les jours de 12 h à 14 h et de 17 h à 22 h, et ferme à 20 h les 24 et 31 décembre. L'entrée est gratuite."
+        }
+      },
+      {
+        "id": "sal-universidade",
+        "aldeia": "Catedrais e Universidade",
+        "nome": "Universidade de Salamanca",
+        "lat": 40.96147,
+        "lng": -5.66733,
+        "raio": 40,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): fachada da Universidade (Escuelas Mayores), Patio de Escuelas",
+        "texto": {
+          "pt": "Esta é a universidade mais antiga de Espanha, fundada em 1218. Na fachada de pedra dourada procure a pequena rã escondida entre a decoração, uma tradição da cidade. A rã inspirou até o videomapping da Plaza Mayor.",
+          "en": "This is the oldest university in Spain, founded in 1218. On the golden stone façade, look for the little frog hidden among the carvings, a tradition of the city. The frog even inspired the video mapping in the Plaza Mayor.",
+          "es": "Esta es la universidad más antigua de España, fundada en 1218. En la fachada de piedra dorada busque la pequeña rana escondida entre la decoración, una tradición de la ciudad. La rana inspiró incluso el videomapping de la Plaza Mayor.",
+          "fr": "Voici la plus ancienne université d'Espagne, fondée en 1218. Sur la façade en pierre dorée, cherchez la petite grenouille cachée parmi les sculptures, une tradition de la ville. La grenouille a même inspiré le mapping vidéo de la Plaza Mayor."
+        }
+      },
+      {
+        "id": "sal-catedral-natividade",
+        "aldeia": "Catedrais e Universidade",
+        "nome": "Catedral e Natividade Monumental",
+        "lat": 40.96095,
+        "lng": -5.66625,
+        "raio": 30,
+        "coord": "estimada",
+        "fonte": "Átrio norte, entre a Plaza de Anaya (40.96133,-5.66601) e a Catedral Nueva (40.96058,-5.66598) - confirmar",
+        "texto": {
+          "pt": "Em Salamanca há duas catedrais contíguas, a Velha e a Nova. No átrio norte está a natividade monumental, com figuras luminosas de 6 metros. Repare também nas coroas de luzes do Rondín de las Edades del Hombre, mesmo ao lado.",
+          "en": "Salamanca has two adjoining cathedrals, the Old and the New. In the north atrium stands the monumental nativity scene, with illuminated figures 6 metres tall. Also notice the crowns of lights at the Rondín de las Edades del Hombre, right next door.",
+          "es": "Salamanca tiene dos catedrales contiguas, la Vieja y la Nueva. En el atrio norte está el belén monumental, con figuras luminosas de 6 metros. Fíjese también en las coronas de luces del Rondín de las Edades del Hombre, justo al lado.",
+          "fr": "Salamanque possède deux cathédrales contiguës, l'Ancienne et la Nouvelle. Dans le parvis nord se trouve la crèche monumentale, avec des figures lumineuses de 6 mètres. Remarquez aussi les couronnes de lumières du Rondín de las Edades del Hombre, juste à côté."
+        }
+      },
+      {
+        "id": "sal-patio-chico",
+        "aldeia": "Catedrais e Universidade",
+        "nome": "Patio Chico",
+        "lat": 40.96026,
+        "lng": -5.66622,
+        "raio": 30,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): Patio Chico",
+        "texto": {
+          "pt": "Neste pequeno pátio junto às catedrais está instalado um presépio de Natal. É um canto calmo, ótimo para uma pausa longe da multidão da praça.",
+          "en": "In this small courtyard beside the cathedrals there is a Christmas nativity scene. It is a quiet corner, perfect for a pause away from the crowds in the square.",
+          "es": "En este pequeño patio junto a las catedrales hay instalado un belén navideño. Es un rincón tranquilo, ideal para una pausa lejos de la multitud de la plaza.",
+          "fr": "Dans cette petite cour à côté des cathédrales, une crèche de Noël a été installée. C'est un coin calme, idéal pour une pause loin de la foule de la place."
+        }
+      },
+      {
+        "id": "sal-huerto-calixto",
+        "aldeia": "Jardins e San Esteban",
+        "nome": "Huerto de Calixto y Melibea",
+        "lat": 40.95949,
+        "lng": -5.66533,
+        "raio": 45,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): Parque Huerto de Calixto y Melibea (entrada pode ser noutro lado)",
+        "texto": {
+          "pt": "Entramos no «Jardín de las Estrellas y los Deseos», o jardim mais romântico de Salamanca. É um percurso imersivo com corredores de LED, chuvas de estrelas e esculturas em movimento, onde se pede um desejo. Abre todos os dias das 18:30 às 22:00 (até às 20:30 nos dias 24 e 31 de dezembro). A entrada é gratuita, mas pode haver fila, por isso chegue cedo.",
+          "en": "We enter the «Jardín de las Estrellas y los Deseos», the most romantic garden in Salamanca. It is an immersive walk with LED corridors, showers of stars and moving sculptures, where you make a wish. Open every day from 6:30 to 10 pm (until 8:30 pm on 24 and 31 December). Entry is free, but there may be a queue, so arrive early.",
+          "es": "Entramos en el «Jardín de las Estrellas y los Deseos», el jardín más romántico de Salamanca. Es un recorrido inmersivo con pasillos de LED, lluvias de estrellas y esculturas en movimiento, donde se pide un deseo. Abre todos los días de 18:30 a 22:00 (hasta las 20:30 los días 24 y 31 de diciembre). La entrada es gratuita, pero puede haber cola, así que llegue pronto.",
+          "fr": "Nous entrons dans le « Jardín de las Estrellas y los Deseos », le jardin le plus romantique de Salamanque. C'est un parcours immersif avec des couloirs de LED, des pluies d'étoiles et des sculptures en mouvement, où l'on fait un vœu. Ouvert tous les jours de 18 h 30 à 22 h (jusqu'à 20 h 30 les 24 et 31 décembre). L'entrée est gratuite, mais il peut y avoir de la file, arrivez tôt."
+        }
+      },
+      {
+        "id": "sal-jardim-polar",
+        "aldeia": "Jardins e San Esteban",
+        "nome": "Jardim Polar (Santo Domingo de la Cruz)",
+        "lat": 40.95923,
+        "lng": -5.66359,
+        "raio": 50,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): Jardines de Santo Domingo - confirmar que e o jardim do Jardim Polar",
+        "texto": {
+          "pt": "Os Jardines de Santo Domingo de la Cruz transformam-se este ano numa oficina de Natal. Há casinhas de gengibre, duendes, bengalas doces e oliveiras enfeitadas, com música e histórias de Natal. Abre todos os dias das 18:30 às 22:00 (até às 20:30 nos dias 24 e 31 de dezembro) e a entrada é gratuita.",
+          "en": "The Jardines de Santo Domingo de la Cruz are turned this year into a Christmas workshop. There are gingerbread houses, elves, candy canes and decorated olive trees, with Christmas music and stories. Open every day from 6:30 to 10 pm (until 8:30 pm on 24 and 31 December) and free to enter.",
+          "es": "Los Jardines de Santo Domingo de la Cruz se transforman este año en un taller de Navidad. Hay casitas de jengibre, duendes, bastones de caramelo y olivos adornados, con música y cuentos navideños. Abre todos los días de 18:30 a 22:00 (hasta las 20:30 los días 24 y 31 de diciembre) y la entrada es gratuita.",
+          "fr": "Les Jardines de Santo Domingo de la Cruz se transforment cette année en atelier de Noël. On y trouve des maisons en pain d'épices, des lutins, des sucres d'orge et des oliviers décorés, avec de la musique et des histoires de Noël. Ouvert tous les jours de 18 h 30 à 22 h (jusqu'à 20 h 30 les 24 et 31 décembre), entrée gratuite."
+        }
+      },
+      {
+        "id": "sal-concilio-trento",
+        "aldeia": "Jardins e San Esteban",
+        "nome": "Plaza del Concilio de Trento",
+        "lat": 40.96074,
+        "lng": -5.66379,
+        "raio": 45,
+        "coord": "osm",
+        "fonte": "OpenStreetMap (Nominatim): Plaza del Concilio de Trento (ha outro resultado em 40.96097,-5.66212) - confirmar",
+        "texto": {
+          "pt": "Nesta praça fica o letreiro luminoso «Salamanca es Navidad», o lema do Natal da cidade, e uma árvore de Natal iluminada. É um bom sítio para a fotografia de grupo. A praça fica mesmo junto ao Convento de San Esteban. Fim do roteiro, bom Natal!",
+          "en": "In this square you will find the illuminated sign «Salamanca es Navidad», the motto of the city's Christmas, and a lit Christmas tree. It is a good spot for a group photo. The square is right beside the Convent of San Esteban. End of the route, Merry Christmas!",
+          "es": "En esta plaza está el letrero luminoso «Salamanca es Navidad», el lema de la Navidad de la ciudad, y un árbol de Navidad iluminado. Es un buen sitio para la foto de grupo. La plaza está junto al Convento de San Esteban. Fin del recorrido, ¡feliz Navidad!",
+          "fr": "Sur cette place se trouvent l'enseigne lumineuse « Salamanca es Navidad », la devise de Noël de la ville, et un sapin de Noël illuminé. C'est un bon endroit pour la photo de groupe. La place est juste à côté du couvent de San Esteban. Fin du parcours, joyeux Noël !"
+        }
+      }
+    ]
+  }
+}
