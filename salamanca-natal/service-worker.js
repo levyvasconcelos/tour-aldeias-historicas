@@ -1,6 +1,6 @@
 // Service Worker - roteiro Natal de Salamanca
 // Para forcar a atualizacao nos telemoveis depois de mudar ficheiros, mude o numero da versao abaixo.
-const VERSAO = 'v5';
+const VERSAO = 'v6';
 const CACHE = 'euro-tours-natal-salamanca-' + VERSAO;
 const CORE = [
   './', './index.html', './manifest.json', './pontos-tour.json',
