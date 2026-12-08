@@ -37,7 +37,7 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 | 15 | Catedral Nova | ✅ confirmada por Levy | 40.96067502, -5.66586208 | [abrir](https://www.google.com/maps?q=40.96067502,-5.66586208) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 16 | Catedral Velha | ✅ confirmada por Levy | 40.96042954, -5.66654911 | [abrir](https://www.google.com/maps?q=40.96042954,-5.66654911) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 17 | Patio Chico | ✅ confirmada por Levy | 40.96033056, -5.66600645 | [abrir](https://www.google.com/maps?q=40.96033056,-5.66600645) | Coordenada enviada e verificada por Levy (Google Maps) |
-| 18 | Fonda Veracruz (Centro de Visitantes) | 🟡 OpenStreetMap - confirmar | 40.95967, -5.66794 | [abrir](https://www.google.com/maps?q=40.95967,-5.66794) | OpenStreetMap (Nominatim): Fonda Veracruz (sem coordenada do Levy; presepio e casas de banho) |
+| 18 | Fonda Veracruz (Centro de Visitantes) | ✅ confirmada por Levy | 40.95984784, -5.66772734 | [abrir](https://www.google.com/maps?q=40.95984784,-5.66772734) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 19 | Huerto de Calixto y Melibea | ✅ confirmada por Levy | 40.95967231, -5.66492845 | [abrir](https://www.google.com/maps?q=40.95967231,-5.66492845) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 20 | Lienzo da Muralha Romana | ✅ confirmada por Levy | 40.95940188, -5.6647973 | [abrir](https://www.google.com/maps?q=40.95940188,-5.6647973) | Coordenada enviada e verificada por Levy (Google Maps) |
 | 21 | Museu de Art Déco e Art Nouveau (Casa Lis) | ✅ confirmada por Levy | 40.95953195, -5.66659831 | [abrir](https://www.google.com/maps?q=40.95953195,-5.66659831) | Coordenada enviada e verificada por Levy (Google Maps) |
@@ -49,9 +49,9 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 
 ## Atenção especial
 
-- **Sem coordenada sua (🟡):** Palácio de Garcigrande e Fonda Veracruz (posição do OpenStreetMap) e os 3 extras do fim (Torre dos Anaya, Jardim Polar, Plaza del Concilio de Trento), que não estavam na sua lista. Diga-me se os quer manter ou tirar.
+- **Sem coordenada sua (🟡):** Palácio de Garcigrande (posição do OpenStreetMap) e os 3 extras do fim (Torre dos Anaya, Jardim Polar, Plaza del Concilio de Trento), que não estavam na sua lista. Diga-me se os quer manter ou tirar.
 - **Raios pequenos (10-25 m):** na zona da Universidade há 6 pontos a menos de 50 m uns dos outros. O app escolhe sempre o ponto mais próximo. Se dispararem fora de ordem no teste, ajustar o raio.
 - **Ponte Romana e Touro:** o Toro e o Berrão ficam a 12 m um do outro, por isso foram fundidos num só ponto.
-- **Fotos:** o Palácio de Anaya, a Plaza Mayor, a Plaza de Anaya, o Garcigrande e a Fonda não têm foto (podem ser acrescentadas). A foto enviada como Palácio de Anaya mostrava uma catedral e a da Catedral Velha parecia o portal da Nova, por isso foram atribuídas pelo que aparece nelas.
+- **Fotos:** o Palácio de Anaya não tem foto (pode ser acrescentada). A foto enviada como Palácio de Anaya mostrava uma catedral e a da Catedral Velha parecia o portal da Nova, por isso foram atribuídas pelo que aparece nelas.
 - **Textos pouco certos:** Cruz de Cristo, Lienzo da Muralha, Fray Luis e São Martinho foram escritos com informação geral, sem a app oficial. Rever.
 - **Datas:** o tour só faz sentido entre 26/11/2026 e 06/01/2027; luzes acendem às 18h.

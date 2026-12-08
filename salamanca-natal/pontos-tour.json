@@ -2,7 +2,7 @@
   "tour": {
     "nome": "Natal de Salamanca",
     "descricao": "Roteiro a pé pelas luzes e pelo Mercado de Natal de Salamanca",
-    "versao": "1.2.0",
+    "versao": "1.2.1",
     "idiomas": [
       "pt",
       "en",
@@ -112,7 +112,10 @@
           "en": "This 16th-century palace belonged to the lords of Zataraín and Zaratán, who in the 18th century received the title of Viscounts of Garcigrande. Today it is a bank headquarters, but it keeps its Renaissance portal and its angled windows. At Christmas you can see the Neapolitan nativity scene here. It stands on Plaza de los Bandos, a few steps from the Plaza Mayor.",
           "es": "Este palacio del siglo XVI perteneció a los señores de Zataraín y Zaratán, que en el siglo XVIII recibieron el título de Vizcondes de Garcigrande. Hoy es sede de un banco, pero conserva la portada renacentista y las ventanas achaflanadas. En Navidad se puede ver aquí el belén napolitano. Está en la Plaza de los Bandos, a pocos pasos de la Plaza Mayor.",
           "fr": "Ce palais du XVIe siècle appartenait aux seigneurs de Zataraín et Zaratán, qui reçurent au XVIIIe siècle le titre de vicomtes de Garcigrande. Il abrite aujourd'hui le siège d'une banque, mais garde son portail Renaissance et ses fenêtres en chanfrein. À Noël, on peut y voir la crèche napolitaine. Il se trouve sur la Plaza de los Bandos, à quelques pas de la Plaza Mayor."
-        }
+        },
+        "img": [
+          "images/garcigrande.jpg"
+        ]
       },
       {
         "id": "sal-plaza-mayor",
@@ -128,7 +131,10 @@
           "en": "You are in one of the great squares of Spanish Baroque, built between 1729 and 1755 in golden Villamayor stone, which changes colour with the light. The project was begun by Alberto de Churriguera, and the Town Hall closes the north side. At Christmas the tree is 23 metres tall and, every day at 6:30 pm and 7:30 pm, the Town Hall façade becomes a screen for the video mapping show «La rana que detuvo la Navidad», about 10 minutes long and free. On some days there is an extra show at 9 pm.",
           "es": "Está en una de las grandes plazas del barroco español, construida entre 1729 y 1755 en piedra dorada de Villamayor, que cambia de color con la luz. El proyecto lo inició Alberto de Churriguera y el Ayuntamiento cierra el lado norte. En Navidad el árbol mide 23 metros y, todos los días a las 18:30 y a las 19:30, la fachada del Ayuntamiento sirve de pantalla al videomapping «La rana que detuvo la Navidad», de unos 10 minutos y gratuito. Algunos días hay un pase extra a las 21:00.",
           "fr": "Vous êtes sur l'une des grandes places du baroque espagnol, construite entre 1729 et 1755 en pierre dorée de Villamayor, qui change de couleur selon la lumière. Le projet a été lancé par Alberto de Churriguera et l'hôtel de ville ferme le côté nord. À Noël, le sapin mesure 23 mètres et, chaque jour à 18 h 30 et 19 h 30, la façade de l'hôtel de ville sert d'écran au mapping vidéo « La rana que detuvo la Navidad », d'environ 10 minutes et gratuit. Certains jours, il y a une séance supplémentaire à 21 h."
-        }
+        },
+        "img": [
+          "images/plaza-mayor.jpg"
+        ]
       },
       {
         "id": "sal-sao-martinho",
@@ -217,7 +223,10 @@
           "en": "This square was born during the Peninsular War, when the French general Thiebault had the houses here demolished. On the north side stands the Colegio Mayor de Anaya, the first university college founded in Spain, today the Faculty of Philology. This is where the Christmas Market is set up, with a Venetian-style carousel and the Cathedral behind. It is open every day from 12 to 2 pm and from 5 to 10 pm, and closes at 8 pm on 24 and 31 December. Entry is free.",
           "es": "Esta plaza nació durante la Guerra de la Independencia, cuando el general francés Thiebault mandó derribar las casas que había aquí. En el lado norte está el Colegio Mayor de Anaya, el primer colegio mayor universitario fundado en España, hoy Facultad de Filología. Aquí se instala el Mercado de Navidad, con un carrusel de estilo veneciano y la Catedral al fondo. Abre todos los días de 12 a 14 h y de 17 a 22 h, y cierra a las 20 h los días 24 y 31 de diciembre. La entrada es gratuita.",
           "fr": "Cette place est née pendant la guerre d'Indépendance, quand le général français Thiebault fit démolir les maisons qui s'y trouvaient. Au nord se dresse le Colegio Mayor de Anaya, le premier collège universitaire fondé en Espagne, aujourd'hui faculté de philologie. C'est ici qu'est installé le marché de Noël, avec un manège de style vénitien et la cathédrale en arrière-plan. Il est ouvert tous les jours de 12 h à 14 h et de 17 h à 22 h, et ferme à 20 h les 24 et 31 décembre. L'entrée est gratuite."
-        }
+        },
+        "img": [
+          "images/plaza-anaya.jpg"
+        ]
       },
       {
         "id": "sal-palacio-anaya",
@@ -410,17 +419,20 @@
         "id": "sal-fonda-veracruz",
         "aldeia": "Catedrais e Muralha",
         "nome": "Fonda Veracruz (Centro de Visitantes)",
-        "lat": 40.95967,
-        "lng": -5.66794,
-        "raio": 23,
-        "coord": "osm",
-        "fonte": "OpenStreetMap (Nominatim): Fonda Veracruz (sem coordenada do Levy; presepio e casas de banho)",
+        "lat": 40.95984784,
+        "lng": -5.66772734,
+        "raio": 32,
+        "coord": "ok",
+        "fonte": "Coordenada enviada e verificada por Levy (Google Maps)",
         "texto": {
           "pt": "A Fonda Veracruz é um dos edifícios mais charmosos da cidade e hoje abriga o Centro de Receção de Visitantes, com posto de turismo, casas de banho públicas e cacifos. É um bom sítio para uma pausa e para pedir informações. No Natal, aqui também se pode ver um presépio natalício.",
           "en": "The Fonda Veracruz is one of the most charming buildings in the city and today houses the Visitor Reception Centre, with a tourist information desk, public toilets and lockers. It is a good place for a break and to ask for information. At Christmas you can also see a nativity scene here.",
           "es": "La Fonda Veracruz es uno de los edificios más encantadores de la ciudad y hoy alberga el Centro de Recepción de Visitantes, con punto de información turística, aseos públicos y consigna. Es un buen sitio para una pausa y para pedir información. En Navidad también se puede ver aquí un belén.",
           "fr": "La Fonda Veracruz est l'un des plus charmants bâtiments de la ville et abrite aujourd'hui le Centre d'accueil des visiteurs, avec office de tourisme, toilettes publiques et consignes. C'est un bon endroit pour une pause et pour demander des informations. À Noël, on peut aussi y voir une crèche."
-        }
+        },
+        "img": [
+          "images/fonda.jpg"
+        ]
       },
       {
         "id": "sal-huerto-calixto",
@@ -485,7 +497,7 @@
         "nome": "Monumento à Cruz de Cristo",
         "lat": 40.95931905,
         "lng": -5.66771476,
-        "raio": 23,
+        "raio": 30,
         "coord": "ok",
         "fonte": "Coordenada enviada e verificada por Levy (Google Maps)",
         "texto": {
