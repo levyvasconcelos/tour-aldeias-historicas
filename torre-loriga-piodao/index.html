@@ -635,6 +635,16 @@ function raInfoBar(ponto){
   aplicarTraducoes();
   atualizarProgresso();
 })();
+
+(function(){var el=document.getElementById('input-senha');if(!el)return;
+el.setAttribute('maxlength','14');el.setAttribute('inputmode','text');
+el.addEventListener('input',function(e){var apagar=e.inputType&&e.inputType.indexOf('delete')===0;
+var r=el.value.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,11);var o=r.slice(0,3);
+if(r.length>3||(r.length===3&&!apagar))o+='-';
+if(r.length>3)o+=r.slice(3,7);
+if(r.length>7||(r.length===7&&!apagar))o+='-';
+if(r.length>7)o+=r.slice(7,11);
+if(o!==el.value)el.value=o;});})();
 </script>
 </body>
 </html>
