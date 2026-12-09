@@ -1,9 +1,9 @@
 // Service Worker - roteiro Belmonte, Sortelha e Sabugal
 // Para forcar a atualizacao nos telemoveis depois de mudar ficheiros, mude o numero da versao abaixo.
-const VERSAO = 'v3';
+const VERSAO = 'v4';
 const CACHE = 'euro-tours-belmonte-sortelha-sabugal-' + VERSAO;
 const CORE = [
-  './', './index.html', './codigos.js', './manifest.json', './pontos-tour.json',
+  './', './index.html', './manifest.json', './pontos-tour.json',
   'images/logo-euro-tours.png',
   'https://unpkg.com/leaflet/dist/leaflet.css',
   'https://unpkg.com/leaflet/dist/leaflet.js'

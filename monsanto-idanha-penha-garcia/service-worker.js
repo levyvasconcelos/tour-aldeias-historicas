@@ -1,9 +1,9 @@
 // Service Worker - roteiro Monsanto, Idanha-a-Velha e Penha Garcia
 // Para forcar a atualizacao nos telemoveis depois de mudar ficheiros, mude o numero da versao abaixo.
-const VERSAO = 'v4';
+const VERSAO = 'v5';
 const CACHE = 'euro-tours-monsanto-idanha-penha-garcia-' + VERSAO;
 const CORE = [
-  './', './index.html', './codigos.js', './manifest.json', './pontos-tour.json',
+  './', './index.html', './manifest.json', './pontos-tour.json',
   'images/logo-euro-tours.png',
   'https://unpkg.com/leaflet/dist/leaflet.css',
   'https://unpkg.com/leaflet/dist/leaflet.js'
