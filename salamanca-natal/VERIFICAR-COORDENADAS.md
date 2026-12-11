@@ -54,6 +54,6 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 
 ## Natal de Salamanca v2 (6 pontos do plano oficial)
 Pontos: Huerto de Calixto y Melibea, Plaza Mayor, Mirador de Santo Domingo, Plaza de los Bandos, Plaza de Anaya, Patio Chico.
-🔴 Mirador de Santo Domingo (40.9588, -5.6693): posição ESTIMADA, confirmar no local ou no Google Maps.
+✅ Mirador de Santo Domingo (40.95958, -5.66205): coordenada enviada pelo Levy.
 🔴 Plaza de los Bandos (40.96737, -5.66428): usa a coordenada do Palácio de Garcigrande (fica na mesma praça), confirmar.
 Os 23 pontos completos estão agora em `../salamanca/`.
