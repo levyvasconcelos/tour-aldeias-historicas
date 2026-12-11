@@ -360,6 +360,7 @@ function revelarPonto(p){if(!p._visivel){p._visivel=true;p._camadas.forEach(c=>c
 function revelarAldeia(nome){pontos.forEach(p=>{if(p.aldeia===nome)revelarPonto(p)})}
 // O ponto de encontro Euro Tours aparece sempre no mapa
 pontos.forEach(p=>{if(p.nome.indexOf('Ponto de encontro')===0)revelarPonto(p)});
+map.fitBounds(L.latLngBounds(pontos.map(p=>[p.lat,p.lng])),{padding:[30,30],maxZoom:16});
 
 
 // ================================================================
