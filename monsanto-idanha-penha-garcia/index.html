@@ -630,6 +630,15 @@ if(r.length>3)o+=r.slice(3,7);
 if(r.length>7||(r.length===7&&!apagar))o+='-';
 if(r.length>7)o+=r.slice(7,11);
 if(o!==el.value)el.value=o;});})();
+
+// ---- Tempo e temperatura (Open-Meteo; usa o centro fixo do roteiro, nao a posicao do cliente) ----
+(function(){var LAT=40.026,LNG=-7.103;
+var b=document.createElement('div');b.id='tempo-badge';b.setAttribute('aria-live','polite');
+b.style.cssText='position:fixed;left:8px;bottom:8px;z-index:900;background:rgba(255,255,255,.9);color:#1a3a2a;border-radius:14px;padding:3px 9px;font:600 13px system-ui,sans-serif;box-shadow:0 1px 6px rgba(0,0,0,.25);display:none;pointer-events:none';
+document.body.appendChild(b);
+function ic(c){if(c===0)return'☀️';if(c<=2)return'🌤️';if(c===3)return'☁️';if(c===45||c===48)return'🌫️';if(c>=51&&c<=57)return'🌦️';if(c>=61&&c<=67)return'🌧️';if(c>=71&&c<=77)return'❄️';if(c>=80&&c<=82)return'🌦️';if(c>=85&&c<=86)return'🌨️';if(c>=95)return'⛈️';return'🌡️'}
+function atualizar(){fetch('https://api.open-meteo.com/v1/forecast?latitude='+LAT+'&longitude='+LNG+'&current=temperature_2m,weather_code&timezone=auto').then(function(r){return r.json()}).then(function(d){var c=d.current;if(!c)throw 0;b.textContent=ic(c.weather_code)+' '+Math.round(c.temperature_2m)+'°C';b.style.display='block'}).catch(function(){b.style.display='none'})}
+atualizar();setInterval(atualizar,900000);})();
 </script>
 </body>
 </html>
