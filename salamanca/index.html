@@ -352,7 +352,9 @@ aldeias.forEach(a=>{
   L.circle([a.lat,a.lng],{radius:a.raio,color:"#c9a84c",weight:2,dashArray:'6 6',fillOpacity:.04}).addTo(map);
 });
 pontos.forEach(p=>{
-  p._camadas=[L.marker([p.lat,p.lng]).bindPopup(()=>criarPopup(p)),L.circle([p.lat,p.lng],{radius:p.raio,color:"#2e7d32",fillOpacity:.07})];
+  const _enc=p.nome.indexOf('Ponto de encontro')===0;
+  const _icone=_enc?L.divIcon({html:'<div style="width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#e53935;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center"><span style="transform:rotate(45deg);font-size:22px;line-height:1">⭐</span></div>',className:'',iconSize:[0,0],iconAnchor:[0,0],popupAnchor:[0,-34]}):undefined;
+  p._camadas=[L.marker([p.lat,p.lng],_enc?{icon:_icone,zIndexOffset:1000}:{}).bindPopup(()=>criarPopup(p)),L.circle([p.lat,p.lng],{radius:p.raio,color:_enc?"#e53935":"#2e7d32",fillOpacity:.07})];
 });
 function revelarPonto(p){if(!p._visivel){p._visivel=true;p._camadas.forEach(c=>c.addTo(map))}}
 function revelarAldeia(nome){pontos.forEach(p=>{if(p.aldeia===nome)revelarPonto(p)})}
