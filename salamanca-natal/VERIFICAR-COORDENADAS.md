@@ -51,3 +51,9 @@ Legenda: 🟡 posição vinda do OpenStreetMap (local com nome, mas pode não se
 - **Fotos:** a foto da Catedral Velha parecia o portal da Nova; foi atribuída pelo que aparece nela. O Cruz de Cristo e o Lienzo foram enviados por si.
 - **Textos pouco certos:** Cruz de Cristo, Lienzo da Muralha, Fray Luis e São Martinho foram escritos com informação geral, sem a app oficial. Rever.
 - **Datas:** o tour só faz sentido entre 26/11/2026 e 06/01/2027; luzes acendem às 18h.
+
+## Natal de Salamanca v2 (6 pontos do plano oficial)
+Pontos: Huerto de Calixto y Melibea, Plaza Mayor, Mirador de Santo Domingo, Plaza de los Bandos, Plaza de Anaya, Patio Chico.
+🔴 Mirador de Santo Domingo (40.9588, -5.6693): posição ESTIMADA, confirmar no local ou no Google Maps.
+🔴 Plaza de los Bandos (40.96737, -5.66428): usa a coordenada do Palácio de Garcigrande (fica na mesma praça), confirmar.
+Os 23 pontos completos estão agora em `../salamanca/`.

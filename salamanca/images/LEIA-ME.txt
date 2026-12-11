@@ -1,0 +1,9 @@
+Coloque aqui o logo: logo-euro-tours.png (ja incluido).
+
+Fotos das zonas (aparecem ao chegar a cada zona):
+  images/zona-plaza-mayor.jpg
+  images/zona-catedrais.jpg
+  images/zona-san-esteban.jpg
+
+Fotos dos pontos: coloque aqui e depois acrescente  img:["images/nome.jpg"]  ao ponto no index.html.
+Sem foto o app funciona na mesma (a galeria fica escondida).
